@@ -1,0 +1,68 @@
+[
+    {
+        "src": "/gallery/winter-unlock-potential.png",
+        "cat": "Promotions",
+        "title": "Unlock Your Potential",
+        "alt": "Winter exclusive offer for new members at Shankhamul Health Club"
+    },
+    {
+        "src": "/gallery/new-member-discount.png",
+        "cat": "Promotions",
+        "title": "37.5% Off for New Members",
+        "alt": "New member discount promotional flyer at Shankhamul Health Club"
+    },
+    {
+        "src": "/gallery/be-strong-train-hard.png",
+        "cat": "Promotions",
+        "title": "Be Strong & Train Hard",
+        "alt": "Winter offer promotional poster — Be Strong and Train Hard"
+    },
+    {
+        "src": "/gallery/handstand-split-training.png",
+        "cat": "Training",
+        "title": "Advanced Calisthenics",
+        "alt": "Member performing a handstand split on the gym floor at Shankhamul Health Club"
+    },
+    {
+        "src": "/gallery/birthday-celebration-bench.png",
+        "cat": "Community",
+        "title": "Birthday at the Gym",
+        "alt": "Members celebrating a birthday together on the weight bench"
+    },
+    {
+        "src": "/gallery/community-group-celebration.png",
+        "cat": "Community",
+        "title": "Community Celebration",
+        "alt": "Large group photo with fruit and cake during a gym community event"
+    },
+    {
+        "src": "/gallery/anniversary-ceremony.png",
+        "cat": "Events",
+        "title": "Anniversary Ceremony",
+        "alt": "Traditional ceremony with offerings during a Shankhamul Health Club celebration"
+    },
+    {
+        "src": "/gallery/9th-anniversary-celebration.png",
+        "cat": "Events",
+        "title": "9th Happy Anniversary",
+        "alt": "9th anniversary celebration with cake, fruit, and members seated on yoga mats"
+    },
+    {
+        "src": "/gallery/guest-honoring-ceremony.png",
+        "cat": "Events",
+        "title": "Honoring Our Guests",
+        "alt": "Special guests with marigold garlands during a ceremony at the fitness centre"
+    },
+    {
+        "src": "/gallery/traditional-blessing-ceremony.png",
+        "cat": "Events",
+        "title": "Traditional Blessing",
+        "alt": "Blessing ceremony with garlands inside Shankhamul Health Club gym"
+    },
+    {
+        "src": "/gallery/spiritual-puja-session.png",
+        "cat": "Events",
+        "title": "Puja & Wellness Session",
+        "alt": "Traditional puja with harmonium and tabla inside the health club"
+    }
+]
